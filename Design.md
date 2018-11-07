@@ -1,4 +1,4 @@
-# Project Design with UML diagram and description <br/>
+# Project Design with UML Diagram and Description <br/>
 ## Human Users UML Diagram:<br/>
 ![](https://github.com/heylch/cs5200_project/blob/master/user.png)
 ## Domain Objects UML Diagram:<br/>
